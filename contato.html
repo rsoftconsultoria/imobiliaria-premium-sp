@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato | RSoft Imóveis - Imobiliária Premium São Paulo</title>
+    <meta name="description" content="Entre em contato com a RSoft Imóveis, referência em imóveis de alto padrão nos bairros nobres de São Paulo. Atendimento personalizado para clientes exigentes.">
+    <meta property="og:title" content="Contato | RSoft Imóveis - Imobiliária Premium São Paulo">
+    <meta property="og:description" content="Entre em contato com a RSoft Imóveis, referência em imóveis de alto padrão nos bairros nobres de São Paulo.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=1200&q=80">
+    <meta property="og:url" content="https://rsoftimoveis.com.br/contato">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23d4af37'><path d='M18 2H6C4.34 2 3 3.34 3 5v14c0 1.66 1.34 3 3 3h12c1.66 0 3-1.34 3-3V5c0-1.66-1.34-3-3-3zm0 16H6V5h12v13zm-6-9c1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3 1.34 3 3 3zm0 9c2.33 0 7-1.17 7-3.5C19 11.67 15.5 11 12 11s-7 .67-7 2.5C5 17.83 9.67 19 12 19z'/></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Raleway:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .whatsapp-float {
+            position: fixed;
+            width: 60px;
+            height: 60px;
+            bottom: 40px;
+            right: 40px;
+            background-color: #25d366;
+            color: white;
+            border-radius: 50px;
+            text-align: center;
+            font-size: 30px;
+            box-shadow: 0 4px 20px rgba(37, 211, 102, 0.5);
+            z-index: 100;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            animation: pulse 2s infinite;
+            transition: all 0.3s ease;
+        }
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 25px rgba(37, 211, 102, 0.7);
+        }
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+            70% { box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+    </style>
+</head>
+<body>
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/5511999887766?text=Olá!%20Vim%20pelo%20site" class="whatsapp-float" target="_blank" aria-label="Conversar no WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar fixed-top">
+        <div class="container nav-container">
+            <a href="index.html" class="logo" aria-label="RSoft Imóveis">
+                <i class="fas fa-gem logo-icon"></i>
+                <span class="logo-text">RSoft Imóveis</span>
+            </a>
+            <button class="hamburger" aria-label="Menu" aria-expanded="false">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="index.html"><i class="fas fa-home"></i> Início</a></li>
+                <li class="nav-item"><a href="imoveis.html"><i class="fas fa-building-columns"></i> Imóveis</a></li>
+                <li class="nav-item"><a href="sobre.html"><i class="fas fa-info-circle"></i> Sobre</a></li>
+                <li class="nav-item active"><a href="contato.html"><i class="fas fa-envelope"></i> Contato</a></li>
+                <li class="nav-item cta-button"><a href="#form-contato" class="btn-primary"><i class="fas fa-calendar-check"></i> Agendar Visita</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero contact-hero">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content" data-aos="fade-up">
+                <h1 class="hero-title"><i class="fas fa-envelope-open-text"></i> Fale Conosco</h1>
+                <p class="hero-subtitle">Entre em contato com nossa equipe especializada para um atendimento personalizado e descubra o imóvel dos seus sonhos nos melhores bairros de São Paulo.</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contact Section -->
+    <main class="main-content">
+        <section class="section contact-section">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <h2><i class="fas fa-headset"></i> Atendimento Exclusivo</h2>
+                    <p>Nossa equipe está pronta para oferecer a melhor experiência em negócios imobiliários de alto padrão.</p>
+                </div>
+                
+                <div class="contact-grid">
+                    <!-- Contact Form -->
+                    <div class="contact-form-wrapper" data-aos="fade-right" data-aos-delay="100">
+                        <h3><i class="fas fa-edit"></i> Envie sua Mensagem</h3>
+                        <form id="form-contato" class="contact-form">
+                            <div class="form-group">
+                                <label for="nome"><i class="fas fa-user"></i> Nome Completo</label>
+                                <input type="text" id="nome" name="nome" required placeholder="Digite seu nome completo">
+                                <div class="error-message"></div>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="email"><i class="fas fa-envelope"></i> E-mail</label>
+                                    <input type="email" id="email" name="email" required placeholder="seu@email.com">
+                                    <div class="error-message"></div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="telefone"><i class="fas fa-phone"></i> Telefone</label>
+                                    <input type="tel" id="telefone" name="telefone" required placeholder="(11) 99999-9999">
+                                    <div class="error-message"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="assunto"><i class="fas fa-tag"></i> Assunto</label>
+                                <select id="assunto" name="assunto" required>
+                                    <option value="">Selecione um assunto</option>
+                                    <option value="compra">Compra de Imóvel</option>
+                                    <option value="venda">Venda de Imóvel</option>
+                                    <option value="aluguel">Aluguel Premium</option>
+                                    <option value="consultoria">Consultoria</option>
+                                    <option value="outro">Outro</option>
+                                </select>
+                                <div class="error-message"></div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="mensagem"><i class="fas fa-comment-dots"></i> Mensagem</label>
+                                <textarea id="mensagem" name="mensagem" rows="5" required placeholder="Descreva sua necessidade ou interesse..."></textarea>
+                                <div class="error-message"></div>
+                            </div>
+                            
+                            <div class="form-group consent">
+                                <input type="checkbox" id="consent" name="consent" required>
+                                <label for="consent">Concordo em receber comunicações da RSoft Imóveis sobre imóveis e serviços relacionados.</label>
+                            </div>
+                            
+                            <button type="submit" class btn-primary btn-submit">
+                                <i class="fas fa-paper-plane"></i> Enviar Mensagem
+                            </button>
+                        </form>
+                    </div>
+                    
+                    <!-- Contact Info -->
+                    <div class="contact-info-wrapper" data-aos="fade-left" data-aos-delay="200">
+                        <h3><i class="fas fa-map-marker-alt"></i> Nossa Localização</h3>
+                        <div class="contact-info">
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-map-pin"></i>
+                                </div>
+                                <div class="contact-details">
+                                    <h4>Endereço Principal</h4>
+                                    <p>Av. Brigadeiro Faria Lima, 2277<br>Jardim Paulistano, São Paulo - SP<br>CEP: 01452-000</p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-clock"></i>
+                                </div>
+                                <div class="contact-details">
+                                    <h4>Horário de Atendimento</h4>
+                                    <p>Segunda a Sexta: 9h às 19h<br>Sábado: 10h às 16h<br>Domingo: Somante com agendamento</p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-phone-volume"></i>
+                                </div>
+                                <div class="contact-details">
+                                    <h4>Telefones</h4>
+                                    <p>Fixo: (11) 3078-5500<br>WhatsApp: (11) 99988-7766<br>Emergências: (11) 99977-6655</p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-envelope-open"></i>
+                                </div>
+                                <div class="contact-details">
+                                    <h4>E-mails</h4>
+                                    <p>Geral: contato@rsoftimoveis.com.br<br>Vendas: vendas@rsoftimoveis.com.br<br>Aluguel: aluguel@rsoftimoveis.com.br</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="social-contact">
+                            <h4><i class="fas fa-share-alt"></i> Conecte-se Conosco</h4>
+                            <div class="social-icons">
+                                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                            </div>
+                        </div>
+                        
+                        <div class="cta-box">
+                            <i class="fas fa-calendar-star"></i>
+                            <h4>Agendamento Express</h4>
+                            <p>Precisa de um horário específico? Agende uma visita personalizada com um de nossos corretores especialistas.</p>
+                            <a href="https://wa.me/5511999887766?text=Olá!%20Gostaria%20de%20agendar%20uma%20visita." class="btn-secondary" target="_blank">
+                                <i class="fab fa-whatsapp"></i> Agendar pelo WhatsApp
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Map Section -->
+        <section class="section map-section">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <h2><i class="fas fa-map-marked-alt"></i> Nossa Localização no Mapa</h2>
+                    <p>Estamos estrategicamente localizados no coração dos bairros nobres de São Paulo.</p>
+                </div>
+                <div class="map-container" data-aos="zoom-in" data-aos-delay="100">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.197353322576!2d-46.6828169246838!3d-23.56134717882947!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce576b66b93445%3A0xcf85e0c6e5c4c8e0!2sAv.%20Brigadeiro%20Faria%20Lima%2C%202277%20-%20Jardim%20Paulistano%2C%20S%C3%A3o%20Paulo%20-%20SP%2C%2001452-000!5e0!3m2!1spt-BR!2sbr!4v1698765432100!5m2!1spt-BR!2sbr" 
+                            width="100%" 
+                            height="450" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade"
+                            title="Localização da RSoft Imóveis em São Paulo">
+                    </iframe>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Testimonials Section -->
+        <section class="section testimonials-section">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <h2><i class="fas fa-star"></i> Avaliações dos Nossos Clientes</h2>
+                    <p>Confira a experiência de quem já realizou negócios conosco.</p>
+                </div>
+                
+                <div class="swiper testimonials-swiper" data-aos="fade-up" data-aos-delay="100">
+                    <div class="swiper-wrapper">
+                        <!-- Testimonial 1 -->
+                        <div class="swiper-slide testimonial-card">
+                            <div class="testimonial-header">
+                                <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=400&q=80" alt="Cliente Marina Silva" class="testimonial-photo">
+                                <div class="testimonial-author">
+                                    <h4>Marina Silva</h4>
+                                    <p class="location"><i class="fas fa-map-marker-alt"></i> Jardins, SP</p>
+                                </div>
+                                <div class="google-rating">
+                                    <i class="fab fa-google"></i>
+                                    <span class="rating">4.9</span>
+                                </div>
+                            </div>
+                            <div class="testimonial-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p class="testimonial-text">"A equipe da RSoft Imóveis superou todas as expectativas. Encontraram exatamente o apartamento dos meus sonhos no Jardins com um atendimento impecável e personalizado."</p>
+                            <div class="testimonial-date">
+                                <i class="far fa-calendar"></i> 15 de Março, 2024
+                            </div>
+                        </div>
+                        
+                        <!-- Testimonial 2 -->
+                        <div class="swiper-slide testimonial-card">
+                            <div class="testimonial-header">
+                                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&q=80" alt="Cliente Ricardo Almeida" class="testimonial-photo">
+                                <div class="testimonial-author">
+                                    <h4>Ricardo Almeida</h4>
+                                    <p class="location"><i class="fas fa-map-marker-alt"></i> Itaim Bibi, SP</p>
+                                </div>
+                                <div class="google-rating">
+                                    <i class="fab fa-google"></i>
+                                    <span class="rating">5.0</span>
+                                </div>
+                            </div>
+                            <div class="testimonial-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p class="testimonial-text">"Vendi meu apartamento no Itaim através da RSoft e o processo foi extremamente ágil e profissional. O corretor teve um excelente network que fez toda a diferença."</p>
+                            <div class="testimonial-date">
+                                <i class="far fa-calendar"></i> 3 de Abril, 2024
+                            </div>
+                        </div>
+                        
+                        <!-- Testimonial 3 -->
+                        <div class="swiper-slide testimonial-card">
+                            <div class="testimonial-header">
+                                <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=400&q=80" alt="Cliente Fernanda Costa" class="testimonial-photo">
+                                <div class="testimonial-author">
+                                    <h4>Fernanda Costa</h4>
+                                    <p class="location"><i class="fas fa-map-marker-alt"></i> Vila Nova Conceição, SP</p>
+                                </div>
+                                <div class="google-rating">
+                                    <i class="fab fa-google"></i>
+                                    <span class="rating">4.8</span>
+                                </div>
+                            </div>
+                            <div class="testimonial-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p class="testimonial-text">"Aluguei uma cobertura de luxo através da RSoft. Todo o processo foi transparente e a assessoria durante a negociação foi fundamental para fechar um ótimo contrato."</p>
+                            <div class="testimonial-date">
+                                <i class="far fa-calendar"></i> 22 de Fevereiro, 2024
+                            </div>
+                        </div>
+                        
+                        <!-- Testimonial 4 -->
+                        <div class="swiper-slide testimonial-card">
+                            <div class="testimonial-header">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=80" alt="Cliente Pedro Santos" class="testimonial-photo">
+                                <div class="testimonial-author">
+                                    <h4>Pedro Santos</h4>
+                                    <p class="location"><i class="fas fa-map-marker-alt"></i> Moema, SP</p>
+                                </div>
+                                <div class="google-rating">
+                                    <i class="fab fa-google"></i>
+                                    <span class="rating">4.9</span>
+                                </div>
+                            </div>
+                            <div class="testimonial-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p class="testimonial-text">"Comprei minha primeira casa em Moema com a ajuda da RSoft. A equipe foi paciente e me apresentou diversas opções até encontrar a perfeita para minha família."</p>
+                            <div class="testimonial-date">
+                                <i class="far fa-calendar"></i> 10 de Janeiro, 2024
+                            </div>
+                        </div>
+                        
+                        <!-- Testimonial 5 -->
+                        <div class="swiper-slide testimonial-card">
+                            <div class="testimonial-header">
+                                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=400&q=80" alt="Cliente Carla Mendes" class="testimonial-photo">
+                                <div class="testimonial-author">
+                                    <h4>Carla Mendes</h4>
+                                    <p class="location"><i class="fas fa-map-marker-alt"></i> Alto de Pinheiros, SP</p>
+                                </div>
+                                <div class="google-rating">
+                                    <i class="fab fa-google"></i>
+                                    <span class="rating">5.0</span>
+                                </div>
+                            </div>
+                            <div class="testimonial-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p class="testimonial-text">"Serviço premium do início ao fim! A consultoria para investimento em imóveis que recebi foi fundamental para minha carteira de ativos. Recomendo fortemente!"</p>
+                            <div class="testimonial-date">
+                                <i class="far fa-calendar"></i> 5 de Março, 2024
+                            </div>
+                        </div>
+                        
+                        <!-- Testimonial 6 -->
+                        <div class="swiper-slide testimonial-card">
+                            <div class="testimonial-header">
+                                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&q=80" alt="Cliente Roberto Lima" class="testimonial-photo">
+                                <div class="testimonial-author">
+                                    <h4>Roberto Lima</h4>
+                                    <p class="location"><i class="fas fa-map-marker-alt"></i> Brooklin, SP</p>
+                                </div>
+                                <div class="google-rating">
+                                    <i class="fab fa-google"></i>
+                                    <span class="rating">4.9</span>
+                                </div>
+                            </div>
+                            <div class="testimonial-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p class="testimonial-text">"A RSoft intermediou a compra do meu escritório comercial no Brooklin. Profissionalismo, conhecimento de mercado e negociação excelente. Parceiros de confiança!"</p>
+                            <div class="testimonial-date">
+                                <i class="far fa-calendar"></i> 18 de Abril, 2024
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-pagination"></div>
+                    <div class="swiper-button-next"></div>
+                    <div class="swiper-button-prev"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3><i class="fas fa-gem"></i> RSoft Imóveis</h3>
+                    <p>Especialistas em imóveis de alto padrão nos melhores bairros de São Paulo. Mais de 15 anos de experiência no mercado imobiliário premium.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3><i class="fas fa-link"></i> Links Rápidos</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html"><i class="fas fa-chevron-right"></i> Início</a></li>
+                        <li><a href="imoveis.html"><i class="fas fa-chevron-right"></i> Imóveis em Destaque</a></li>
+                        <li><a href="imoveis.html"><i class="fas fa-chevron-right"></i> Compra</a></li>
+                        <li><a href="imoveis.html"><i class="fas fa-chevron-right"></i> Venda</a></li>
+                        <li><a href="imoveis.html"><i class="fas fa-chevron-right"></i> Aluguel Premium</a></li>
+                        <li><a href="sobre.html"><i class="fas fa-chevron-right"></i> Sobre Nós</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3><i class="fas fa-building"></i> Tipos de Imóveis</h3>
+                    <ul class="footer-links">
+                        <li><a href="#"><i class="fas fa-building"></i> Apartamentos</a></li>
+                        <li><a href="#"><i class="fas fa-home"></i> Casas</a></li>
+                        <li><a href="#"><i class="fas fa-archway"></i> Coberturas</a></li>
+                        <li><a href="#"><i class="fas fa-city"></i> Prédios</a></li>
+                        <li><a href="#"><i class="fas fa-store"></i> Lojas Comerciais</a></li>
+                        <li><a href="#"><i class="fas fa-warehouse"></i> Galpões</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3><i class="fas fa-phone"></i> Contato</h3>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt"></i> Av. Brigadeiro Faria Lima, 2277</li>
+                        <li><i class="fas fa-phone"></i> (11) 3078-5500</li>
+                        <li><i class="fas fa-envelope"></i> contato@rsoftimoveis.com.br</li>
+                        <li><i class="fas fa-clock"></i> Seg-Sex: 9h-19h | Sáb: 10h-16h</li>
+                    </ul>
+                    <div class="newsletter">
+                        <h4><i class="fas fa-newspaper"></i> Newsletter</h4>
+                        <p>Receba nossos lançamentos exclusivos</p>
+                        <form class="newsletter-form">
+                            <input type="email" placeholder="Seu e-mail" required>
+                            <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year">2024</span> RSoft Imóveis. Todos os direitos reservados. CRECI-SP: 12345-J</p>
+                <p class="footer-links">
+                    <a href="#">Política de Privacidade</a> | 
+                    <a href="#">Termos de Uso</a> | 
+                    <a href="#">Mapa do Site</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 800,
+            offset: 100,
+            once: true
+        });
+        
+        // Initialize Swiper
+        document.addEventListener('DOMContentLoaded', function() {
+            const testimonialsSwiper = new Swiper('.testimonials-swiper', {
+                slidesPerView: 1,
+                spaceBetween: 30,
+                loop: true,
+                autoplay: {
+                    delay: 5000,
+                    disableOnInteraction: false,
+                },
+                pagination: {
+                    el: '.swiper-pagination',
+                    clickable: true,
+                },
+                navigation: {
+                    nextEl: '.swiper-button-next',
+                    prevEl: '.swiper-button-prev',
+                },
+                breakpoints: {
+                    768: {
+                        slidesPerView: 2,
+                    },
+                    1024: {
+                        slidesPerView: 3,
+                    }
+                }
+            });
+            
+            // Current year for copyright
+            document.getElementById('current-year').textContent = new Date().getFullYear();
+            
+            // Form validation
+            const contactForm = document.getElementById('form-contato');
+            if (contactForm) {
+                contactForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    let valid = true;
+                    const requiredFields = contactForm.querySelectorAll('[required]');
+                    
+                    requiredFields.forEach(field => {
+                        const errorElement = field.parentElement.querySelector('.error-message');
+                        errorElement.textContent = '';
+                        
+                        if (!field.value.trim()) {
+                            errorElement.textContent = 'Este campo é obrigatório';
+                            valid = false;
+                        } else if (field.type === 'email' && !isValidEmail(field.value)) {
+                            errorElement.textContent = 'E-mail inválido';
+                            valid = false;
+                        } else if (field.type === 'tel' && !isValidPhone(field.value)) {
+                            errorElement.textContent = 'Telefone inválido';
+                            valid = false;
+                        }
+                    });
+                    
+                    if (valid) {
+                        // Simulate form submission
+                        const submitBtn = contactForm.querySelector('.btn-submit');
+                        const originalText = submitBtn.innerHTML;
+                        submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Enviando...';
+                        submitBtn.disabled = true;
+                        
+                        setTimeout(() => {
+                            alert('Mensagem enviada com sucesso! Entraremos em contato em breve.');
+                            contactForm.reset();
+                            submitBtn.innerHTML = originalText;
+                            submitBtn.disabled = false;
+                        }, 1500);
+                    }
+                });
+                
+                function isValidEmail(email) {
+                    return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+                }
+                
+                function isValidPhone(phone) {
+                    return /^\(?\d{2}\)?\s?\d{4,5}-?\d{4}$/.test(phone);
+                }
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,1002 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Meta Tags SEO -->
+    <title>Imóveis de Luxo São Paulo | Catálogo Premium - RSoft Imóveis</title>
+    <meta name="description" content="Explore nosso catálogo exclusivo de imóveis de alto padrão em São Paulo. Apartamentos, coberturas e casas nos bairros mais nobres como Jardins, Itaim e Vila Nova Conceição.">
+    <meta name="keywords" content="imóveis de luxo, apartamento alto padrão, cobertura São Paulo, Jardins, Itaim Bibi, Vila Nova Conceição">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Imóveis de Luxo São Paulo | Catálogo Premium - RSoft Imóveis">
+    <meta property="og:description" content="Descubra os imóveis mais exclusivos de São Paulo com a RSoft Imóveis.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://rsoftimoveis.com.br/imoveis">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=1200&q=80">
+    
+    <!-- Favicon SVG Inline -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%231a1a1a'/><path d='M30 30 L70 30 L70 50 L80 50 L50 80 L20 50 L30 50 Z' fill='%23d4af37'/><circle cx='50' cy='35' r='5' fill='%23ffffff'/></svg>">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- AOS -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css">
+    
+    <!-- Swiper -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <style>
+        :root {
+            --dark-primary: #1a1a1a;
+            --dark-secondary: #2d2d2d;
+            --accent-gold: #d4af37;
+            --accent-champagne: #f5e8d0;
+            --light-gray: #f8f9fa;
+            --white: #ffffff;
+            --transition: all 0.3s ease;
+        }
+    </style>
+</head>
+<body>
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/5511999887766?text=Olá!%20Vim%20pelo%20site%20e%20gostaria%20de%20saber%20mais%20sobre%20os%20imóveis." 
+       class="whatsapp-float" 
+       target="_blank"
+       aria-label="Conversar no WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-gem"></i>
+                <span>RSoft<span class="logo-accent">Imóveis</span></span>
+            </a>
+            
+            <button class="hamburger" aria-label="Menu">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <div class="nav-menu">
+                <ul class="nav-links">
+                    <li><a href="index.html"><i class="fas fa-home"></i> Início</a></li>
+                    <li><a href="imoveis.html" class="active"><i class="fas fa-building-columns"></i> Imóveis</a></li>
+                    <li><a href="sobre.html"><i class="fas fa-star"></i> Sobre</a></li>
+                    <li><a href="contato.html"><i class="fas fa-envelope"></i> Contato</a></li>
+                </ul>
+                
+                <a href="contato.html#agendar" class="nav-cta">
+                    <i class="fas fa-calendar-check"></i>
+                    Agendar Visita
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero-section" data-aos="fade-in">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <i class="fas fa-crown"></i>
+                    Catálogo de Imóveis <span class="highlight">Premium</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Descubra seleção exclusiva dos melhores imóveis de alto padrão em São Paulo. 
+                    Cada propriedade é cuidadosamente curada para atender clientes exigentes.
+                </p>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <i class="fas fa-building"></i>
+                        <span>150+ Imóveis</span>
+                    </div>
+                    <div class="stat-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>8 Bairros Nobres</span>
+                    </div>
+                    <div class="stat-item">
+                        <i class="fas fa-medal"></i>
+                        <span>12 Anos no Mercado</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Filters -->
+    <section class="filters-section" data-aos="fade-up">
+        <div class="container">
+            <div class="section-header">
+                <h2><i class="fas fa-filter"></i> Filtre por Categoria</h2>
+                <p>Encontre o imóvel ideal de acordo com suas preferências</p>
+            </div>
+            
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">
+                    <i class="fas fa-layer-group"></i> Todos
+                </button>
+                <button class="filter-btn" data-filter="apartamento">
+                    <i class="fas fa-building"></i> Apartamentos
+                </button>
+                <button class="filter-btn" data-filter="cobertura">
+                    <i class="fas fa-penthouse"></i> Coberturas
+                </button>
+                <button class="filter-btn" data-filter="casa">
+                    <i class="fas fa-home"></i> Casas
+                </button>
+                <button class="filter-btn" data-filter="duplex">
+                    <i class="fas fa-stairs"></i> Duplex
+                </button>
+                <button class="filter-btn" data-filter="jardins">
+                    <i class="fas fa-tree"></i> Jardins
+                </button>
+            </div>
+            
+            <div class="filter-search">
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" placeholder="Buscar por bairro, endereço ou característica...">
+                </div>
+                <div class="price-range">
+                    <label><i class="fas fa-tag"></i> Faixa de Preço:</label>
+                    <select>
+                        <option>Todos os preços</option>
+                        <option>Até R$ 3.000.000</option>
+                        <option>R$ 3M - R$ 6M</option>
+                        <option>R$ 6M - R$ 10M</option>
+                        <option>Acima de R$ 10M</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Properties Grid -->
+    <main class="properties-section">
+        <div class="container">
+            <div class="properties-grid">
+                <!-- Property 1 -->
+                <article class="property-card" data-category="apartamento jardins" data-aos="fade-up" data-aos-delay="100">
+                    <div class="property-badge">
+                        <span class="badge premium">Premium</span>
+                        <span class="badge price">R$ 8.900.000</span>
+                    </div>
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&q=80" 
+                             alt="Apartamento de luxo com vista panorâmica em Jardins">
+                        <div class="property-overlay">
+                            <button class="quick-view">
+                                <i class="fas fa-expand"></i> Vista Rápida
+                            </button>
+                        </div>
+                    </div>
+                    <div class="property-content">
+                        <h3 class="property-title">
+                            <i class="fas fa-building"></i>
+                            Jardins Luxury Residence
+                        </h3>
+                        <div class="property-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            Jardins, São Paulo - SP
+                        </div>
+                        <div class="property-features">
+                            <div class="feature">
+                                <i class="fas fa-ruler-combined"></i>
+                                <span>320 m²</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-bed"></i>
+                                <span>4 Suítes</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-bath"></i>
+                                <span>5 Banheiros</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-car"></i>
+                                <span>3 Vagas</span>
+                            </div>
+                        </div>
+                        <p class="property-description">
+                            Apartamento com acabamento em mármore italiano, cozinha planejada Boffi, 
+                            varanda gourmet com churrasqueira e vista para o Parque Ibirapuera.
+                        </p>
+                        <div class="property-actions">
+                            <a href="https://wa.me/5511999887766?text=Tenho%20interesse%20no%20Jardins%20Luxury%20Residence" 
+                               class="btn-whatsapp" target="_blank">
+                                <i class="fab fa-whatsapp"></i> WhatsApp
+                            </a>
+                            <a href="#" class="btn-details">
+                                <i class="fas fa-info-circle"></i> Detalhes
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Property 2 -->
+                <article class="property-card" data-category="cobertura itaim" data-aos="fade-up" data-aos-delay="150">
+                    <div class="property-badge">
+                        <span class="badge exclusive">Exclusivo</span>
+                        <span class="badge price">R$ 12.500.000</span>
+                    </div>
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800&q=80" 
+                             alt="Cobertura duplex com piscina no Itaim Bibi">
+                        <div class="property-overlay">
+                            <button class="quick-view">
+                                <i class="fas fa-expand"></i> Vista Rápida
+                            </button>
+                        </div>
+                    </div>
+                    <div class="property-content">
+                        <h3 class="property-title">
+                            <i class="fas fa-penthouse"></i>
+                            Cobertura Itaim Skyline
+                        </h3>
+                        <div class="property-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            Itaim Bibi, São Paulo - SP
+                        </div>
+                        <div class="property-features">
+                            <div class="feature">
+                                <i class="fas fa-ruler-combined"></i>
+                                <span>480 m²</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-bed"></i>
+                                <span>3 Suítes</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-swimming-pool"></i>
+                                <span>Piscina</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-wine-glass-alt"></i>
+                                <span>Adega</span>
+                            </div>
+                        </div>
+                        <p class="property-description">
+                            Último andar com 360° de vista, terraço com piscina infinita, home theater, 
+                            adega climatizada e elevador privativo. Acabamento em madeira nobre.
+                        </p>
+                        <div class="property-actions">
+                            <a href="https://wa.me/5511999887766?text=Tenho%20interesse%20na%20Cobertura%20Itaim%20Skyline" 
+                               class="btn-whatsapp" target="_blank">
+                                <i class="fab fa-whatsapp"></i> WhatsApp
+                            </a>
+                            <a href="#" class="btn-details">
+                                <i class="fas fa-info-circle"></i> Detalhes
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Property 3 -->
+                <article class="property-card" data-category="casa vila-nova" data-aos="fade-up" data-aos-delay="200">
+                    <div class="property-badge">
+                        <span class="badge new">Novo</span>
+                        <span class="badge price">R$ 9.750.000</span>
+                    </div>
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=800&q=80" 
+                             alt="Casa moderna em Vila Nova Conceição">
+                        <div class="property-overlay">
+                            <button class="quick-view">
+                                <i class="fas fa-expand"></i> Vista Rápida
+                            </button>
+                        </div>
+                    </div>
+                    <div class="property-content">
+                        <h3 class="property-title">
+                            <i class="fas fa-home"></i>
+                            Vila Nova Modern House
+                        </h3>
+                        <div class="property-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            Vila Nova Conceição, São Paulo - SP
+                        </div>
+                        <div class="property-features">
+                            <div class="feature">
+                                <i class="fas fa-ruler-combined"></i>
+                                <span>620 m²</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-bed"></i>
+                                <span>5 Suítes</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-tree"></i>
+                                <span>Jardim</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-hot-tub"></i>
+                                <span>SPA</span>
+                            </div>
+                        </div>
+                        <p class="property-description">
+                            Residência contemporânea com arquitetura assinada, jardim vertical, 
+                            piscina com aquecimento, sala de cinema e spa completo com sauna.
+                        </p>
+                        <div class="property-actions">
+                            <a href="https://wa.me/5511999887766?text=Tenho%20interesse%20na%20Vila%20Nova%20Modern%20House" 
+                               class="btn-whatsapp" target="_blank">
+                                <i class="fab fa-whatsapp"></i> WhatsApp
+                            </a>
+                            <a href="#" class="btn-details">
+                                <i class="fas fa-info-circle"></i> Detalhes
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Property 4 -->
+                <article class="property-card" data-category="apartamento moema" data-aos="fade-up" data-aos-delay="250">
+                    <div class="property-badge">
+                        <span class="badge premium">Premium</span>
+                        <span class="badge price">R$ 6.300.000</span>
+                    </div>
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1487956382158-bb926046304a?w=800&q=80" 
+                             alt="Apartamento inteligente em Moema">
+                        <div class="property-overlay">
+                            <button class="quick-view">
+                                <i class="fas fa-expand"></i> Vista Rápida
+                            </button>
+                        </div>
+                    </div>
+                    <div class="property-content">
+                        <h3 class="property-title">
+                            <i class="fas fa-building"></i>
+                            Moema Smart Residence
+                        </h3>
+                        <div class="property-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            Moema, São Paulo - SP
+                        </div>
+                        <div class="property-features">
+                            <div class="feature">
+                                <i class="fas fa-ruler-combined"></i>
+                                <span>280 m²</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-bed"></i>
+                                <span>3 Suítes</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-robot"></i>
+                                <span>Smart Home</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-dumbbell"></i>
+                                <span>Academia</span>
+                            </div>
+                        </div>
+                        <p class="property-description">
+                            Apartamento totalmente automatizado, com sistema de segurança avançado, 
+                            climatização inteligente e acesso direto ao clube com squash e padel.
+                        </p>
+                        <div class="property-actions">
+                            <a href="https://wa.me/5511999887766?text=Tenho%20interesse%20no%20Moema%20Smart%20Residence" 
+                               class="btn-whatsapp" target="_blank">
+                                <i class="fab fa-whatsapp"></i> WhatsApp
+                            </a>
+                            <a href="#" class="btn-details">
+                                <i class="fas fa-info-circle"></i> Detalhes
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Property 5 -->
+                <article class="property-card" data-category="duplex jardins" data-aos="fade-up" data-aos-delay="300">
+                    <div class="property-badge">
+                        <span class="badge exclusive">Exclusivo</span>
+                        <span class="badge price">R$ 7.800.000</span>
+                    </div>
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800&q=80" 
+                             alt="Duplex clássico nos Jardins">
+                        <div class="property-overlay">
+                            <button class="quick-view">
+                                <i class="fas fa-expand"></i> Vista Rápida
+                            </button>
+                        </div>
+                    </div>
+                    <div class="property-content">
+                        <h3 class="property-title">
+                            <i class="fas fa-stairs"></i>
+                            Jardins Classic Duplex
+                        </h3>
+                        <div class="property-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            Jardins, São Paulo - SP
+                        </div>
+                        <div class="property-features">
+                            <div class="feature">
+                                <i class="fas fa-ruler-combined"></i>
+                                <span>350 m²</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-bed"></i>
+                                <span>4 Suítes</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-fireplace"></i>
+                                <span>Lareira</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-book"></i>
+                                <span>Biblioteca</span>
+                            </div>
+                        </div>
+                        <p class="property-description">
+                            Duplex em estilo clássico francês, com pé-direito duplo na sala, 
+                            biblioteca em carvalho, escadaria em mármore travertino e jardim de inverno.
+                        </p>
+                        <div class="property-actions">
+                            <a href="https://wa.me/5511999887766?text=Tenho%20interesse%20no%20Jardins%20Classic%20Duplex" 
+                               class="btn-whatsapp" target="_blank">
+                                <i class="fab fa-whatsapp"></i> WhatsApp
+                            </a>
+                            <a href="#" class="btn-details">
+                                <i class="fas fa-info-circle"></i> Detalhes
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Property 6 -->
+                <article class="property-card" data-category="cobertura brooklin" data-aos="fade-up" data-aos-delay="350">
+                    <div class="property-badge">
+                        <span class="badge new">Novo</span>
+                        <span class="badge price">R$ 15.200.000</span>
+                    </div>
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1565026057446-b97a5a7d45e9?w=800&q=80" 
+                             alt="Cobertura triplex no Brooklin">
+                        <div class="property-overlay">
+                            <button class="quick-view">
+                                <i class="fas fa-expand"></i> Vista Rápida
+                            </button>
+                        </div>
+                    </div>
+                    <div class="property-content">
+                        <h3 class="property-title">
+                            <i class="fas fa-penthouse"></i>
+                            Brooklin Panoramic Triplex
+                        </h3>
+                        <div class="property-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            Brooklin, São Paulo - SP
+                        </div>
+                        <div class="property-features">
+                            <div class="feature">
+                                <i class="fas fa-ruler-combined"></i>
+                                <span>850 m²</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-bed"></i>
+                                <span>6 Suítes</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-helicopter"></i>
+                                <span>Heliponto</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-wine-bottle"></i>
+                                <span>Adega 500 vinhos</span>
+                            </div>
+                        </div>
+                        <p class="property-description">
+                            O mais alto padrão de luxo: triplex com heliponto privativo, salão de festas para 200 pessoas, 
+                            adega climatizada para 500 garrafas e vista desimpedida de São Paulo.
+                        </p>
+                        <div class="property-actions">
+                            <a href="https://wa.me/5511999887766?text=Tenho%20interesse%20no%20Brooklin%20Panoramic%20Triplex" 
+                               class="btn-whatsapp" target="_blank">
+                                <i class="fab fa-whatsapp"></i> WhatsApp
+                            </a>
+                            <a href="#" class="btn-details">
+                                <i class="fas fa-info-circle"></i> Detalhes
+                            </a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Pagination -->
+            <div class="pagination" data-aos="fade-up">
+                <button class="page-btn active">1</button>
+                <button class="page-btn">2</button>
+                <button class="page-btn">3</button>
+                <span class="page-dots">...</span>
+                <button class="page-btn">8</button>
+                <button class="page-next">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section" data-aos="fade-up">
+        <div class="container">
+            <div class="section-header">
+                <h2><i class="fas fa-star"></i> Avaliações de Clientes</h2>
+                <p>O que nossos clientes mais exigentes dizem sobre nossa assessoria</p>
+                <div class="rating-overview">
+                    <div class="google-rating">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Google_%22G%22_Logo.svg/240px-Google_%22G%22_Logo.svg.png" 
+                             alt="Google" class="google-icon">
+                        <div class="rating-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span class="rating-score">4.9/5.0</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Swiper -->
+            <div class="swiper testimonials-swiper">
+                <div class="swiper-wrapper">
+                    <!-- Testimonial 1 -->
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <div class="testimonial-header">
+                                <div class="client-avatar">
+                                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&q=80" 
+                                         alt="Carlos Eduardo">
+                                </div>
+                                <div class="client-info">
+                                    <h4>Carlos Eduardo Silva</h4>
+                                    <p class="client-location">
+                                        <i class="fas fa-map-marker-alt"></i>
+                                        São Paulo - SP
+                                    </p>
+                                </div>
+                                <div class="testimonial-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <span>5.0</span>
+                                </div>
+                            </div>
+                            <p class="testimonial-text">
+                                "A RSoft encontrou exatamente o apartamento que procurava em Jardins. 
+                                A assessoria foi impecável, desde a negociação até a documentação. 
+                                Profissionais extremamente capacitados e atentos aos detalhes."
+                            </p>
+                            <div class="testimonial-footer">
+                                <i class="fab fa-google"></i>
+                                <span>Avaliação Google • Compra de apartamento</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 2 -->
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <div class="testimonial-header">
+                                <div class="client-avatar">
+                                    <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=200&q=80" 
+                                         alt="Fernanda Rocha">
+                                </div>
+                                <div class="client-info">
+                                    <h4>Fernanda Rocha</h4>
+                                    <p class="client-location">
+                                        <i class="fas fa-map-marker-alt"></i>
+                                        Rio de Janeiro - RJ
+                                    </p>
+                                </div>
+                                <div class="testimonial-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <span>5.0</span>
+                                </div>
+                            </div>
+                            <p class="testimonial-text">
+                                "Comprei uma cobertura no Itaim sendo de outro estado. 
+                                A equipe cuidou de tudo: visitas por vídeo, due diligence, 
+                                documentação e até indicação de arquiteto. Serviço premium realmente!"
+                            </p>
+                            <div class="testimonial-footer">
+                                <i class="fab fa-google"></i>
+                                <span>Avaliação Google • Compra de cobertura</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 3 -->
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <div class="testimonial-header">
+                                <div class="client-avatar">
+                                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=200&q=80" 
+                                         alt="Ricardo Almeida">
+                                </div>
+                                <div class="client-info">
+                                    <h4>Ricardo Almeida</h4>
+                                    <p class="client-location">
+                                        <i class="fas fa-map-marker-alt"></i>
+                                        São Paulo - SP
+                                    </p>
+                                </div>
+                                <div class="testimonial-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <span>5.0</span>
+                                </div>
+                            </div>
+                            <p class="testimonial-text">
+                                "Vendi minha casa na Vila Nova Conceição em tempo recorde e acima do mercado. 
+                                O marketing digital que fizeram foi essencial. Fotos profissionais, vídeo tour 360°..."
+                            </p>
+                            <div class="testimonial-footer">
+                                <i class="fab fa-google"></i>
+                                <span>Avaliação Google • Venda de imóvel</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 4 -->
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <div class="testimonial-header">
+                                <div class="client-avatar">
+                                    <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&q=80" 
+                                         alt="Beatriz Costa">
+                                </div>
+                                <div class="client-info">
+                                    <h4>Beatriz Costa</h4>
+                                    <p class="client-location">
+                                        <i class="fas fa-map-marker-alt"></i>
+                                        São Paulo - SP
+                                    </p>
+                                </div>
+                                <div class="testimonial-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <span>5.0</span>
+                                </div>
+                            </div>
+                            <p class="testimonial-text">
+                                "Serviço personalizado que faz toda diferença. Me apresentaram apenas imóveis 
+                                que realmente atendiam minhas exigências. Economizei meses de busca."
+                            </p>
+                            <div class="testimonial-footer">
+                                <i class="fab fa-google"></i>
+                                <span>Avaliação Google • Aluguel premium</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 5 -->
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <div class="testimonial-header">
+                                <div class="client-avatar">
+                                    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=200&q=80" 
+                                         alt="Marcelo Andrade">
+                                </div>
+                                <div class="client-info">
+                                    <h4>Marcelo Andrade</h4>
+                                    <p class="client-location">
+                                        <i class="fas fa-map-marker-alt"></i>
+                                        Brasília - DF
+                                    </p>
+                                </div>
+                                <div class="testimonial-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <span>5.0</span>
+                                </div>
+                            </div>
+                            <p class="testimonial-text">
+                                "Investidor há 15 anos e nunca vi corretagem tão profissional. 
+                                Análise detalhada de cada propriedade, projeção de valorização, 
+                                estudo de mercado. Virei cliente fiel."
+                            </p>
+                            <div class="testimonial-footer">
+                                <i class="fab fa-google"></i>
+                                <span>Avaliação Google • Portfólio investidor</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 6 -->
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <div class="testimonial-header">
+                                <div class="client-avatar">
+                                    <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=200&q=80" 
+                                         alt="Patrícia Santos">
+                                </div>
+                                <div class="client-info">
+                                    <h4>Patrícia Santos</h4>
+                                    <p class="client-location">
+                                        <i class="fas fa-map-marker-alt"></i>
+                                        São Paulo - SP
+                                    </p>
+                                </div>
+                                <div class="testimonial-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                    <span>4.8</span>
+                                </div>
+                            </div>
+                            <p class="testimonial-text">
+                                "A atenção aos detalhes faz a diferença. Notaram que precisava de espaço 
+                                para home office antes mesmo de eu mencionar. Encontraram a casa perfeita!"
+                            </p>
+                            <div class="testimonial-footer">
+                                <i class="fab fa-google"></i>
+                                <span>Avaliação Google • Compra de casa</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section" data-aos="fade-up">
+        <div class="container">
+            <div class="cta-content">
+                <h2><i class="fas fa-search"></i> Não encontrou o imóvel ideal?</h2>
+                <p>Nosso banco de dados tem mais de 150 propriedades premium. Entre em contato para uma busca personalizada.</p>
+                <div class="cta-buttons">
+                    <a href="https://wa.me/5511999887766?text=Quero%20uma%20busca%20personalizada%20de%20imóvel%20premium." 
+                       class="btn-cta-whatsapp" target="_blank">
+                        <i class="fab fa-whatsapp"></i> WhatsApp Exclusivo
+                    </a>
+                    <a href="contato.html" class="btn-cta-call">
+                        <i class="fas fa-phone-alt"></i> (11) 4000-8000
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Column 1 -->
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <i class="fas fa-gem"></i>
+                        <span>RSoft<span class="logo-accent">Imóveis</span></span>
+                    </div>
+                    <p class="footer-about">
+                        Há 12 anos sendo referência em imóveis de alto padrão em São Paulo. 
+                        Atendimento personalizado para clientes exigentes que buscam excelência.
+                    </p>
+                    <div class="footer-certifications">
+                        <span class="cert-badge">
+                            <i class="fas fa-shield-halved"></i> CRECI SP 123.456-J
+                        </span>
+                        <span class="cert-badge">
+                            <i class="fas fa-award"></i> Prêmio Luxury 2023
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Column 2 -->
+                <div class="footer-col">
+                    <h4><i class="fas fa-link"></i> Links Rápidos</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html"><i class="fas fa-chevron-right"></i> Início</a></li>
+                        <li><a href="imoveis.html"><i class="fas fa-chevron-right"></i> Imóveis</a></li>
+                        <li><a href="sobre.html"><i class="fas fa-chevron-right"></i> Sobre Nós</a></li>
+                        <li><a href="contato.html"><i class="fas fa-chevron-right"></i> Contato</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Blog Premium</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Política de Privacidade</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3 -->
+                <div class="footer-col">
+                    <h4><i class="fas fa-map-marker-alt"></i> Contato</h4>
+                    <div class="contact-info">
+                        <p>
+                            <i class="fas fa-building"></i>
+                            Av. Brigadeiro Faria Lima, 2277<br>
+                            Jardim Paulistano, São Paulo - SP
+                        </p>
+                        <p>
+                            <i class="fas fa-phone"></i>
+                            (11) 4000-8000
+                        </p>
+                        <p>
+                            <i class="fas fa-envelope"></i>
+                            contato@rsoftimoveis.com.br
+                        </p>
+                        <p>
+                            <i class="fas fa-clock"></i>
+                            Seg - Sex: 9h às 18h<br>
+                            Sábado: 10h às 14h
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Column 4 -->
+                <div class="footer-col">
+                    <h4><i class="fas fa-share-alt"></i> Redes Sociais</h4>
+                    <p>Siga-nos para ver novidades exclusivas:</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" aria-label="YouTube">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                        <a href="#" aria-label="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" aria-label="Pinterest">
+                            <i class="fab fa-pinterest-p"></i>
+                        </a>
+                    </div>
+                    
+                    <div class="newsletter">
+                        <h5><i class="fas fa-paper-plane"></i> Newsletter Premium</h5>
+                        <p>Receba lançamentos exclusivos antes do mercado.</p>
+                        <form class="newsletter-form">
+                            <input type="email" placeholder="seu@email.com" required>
+                            <button type="submit">
+                                <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="copyright">
+                    <p>
+                        <i class="far fa-copyright"></i> 
+                        2024 RSoft Imóveis Premium. Todos os direitos reservados. 
+                        CRECI SP 123.456-J
+                    </p>
+                </div>
+                <div class="footer-payments">
+                    <span>Aceitamos:</span>
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fas fa-university"></i>
+                    <i class="fas fa-handshake"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="js/main.js"></script>
+    
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 800,
+            offset: 100,
+            once: true,
+            easing: 'ease-out-cubic'
+        });
+
+        // Initialize Swiper
+        document.addEventListener('DOMContentLoaded', function() {
+            const swiper = new Swiper('.testimonials-swiper', {
+                slidesPerView: 1,
+                spaceBetween: 30,
+                loop: true,
+                autoplay: {
+                    delay: 5000,
+                    disableOnInteraction: false,
+                },
+                pagination: {
+                    el: '.swiper-pagination',
+                    clickable: true,
+                },
+                breakpoints: {
+                    768: {
+                        slidesPerView: 2,
+                    },
+                    1024: {
+                        slidesPerView: 3,
+                    }
+                }
+            });
+
+            // Filter functionality
+            const filterButtons = document.querySelectorAll('.filter-btn');
+            const propertyCards = document.querySelectorAll('.property-card');
+
+            filterButtons.forEach(button => {
+                button.addEventListener('click', () => {
+                    // Update active button
+                    filterButtons.forEach(btn => btn.classList.remove('active'));
+                    button.classList.add('active');
+                    
+                    const filterValue = button.getAttribute('data-filter');
+                    
+                    // Filter cards
+                    propertyCards.forEach(card => {
+                        const category = card.getAttribute('data-category');
+                        
+                        if (filterValue === 'all' || category.includes(filterValue)) {
+                            card.style.display = 'block';
+                            setTimeout(() => {
+                                card.style.opacity = '1';
+                                card.style.transform = 'translateY(0)';
+                            }, 10);
+                        } else {
+                            card.style.opacity = '0';
+                            card.style.transform = 'translateY(20px)';
+                            setTimeout(() => {
+                                card.style.display = 'none';
+                            }, 300);
+                        }
+                    });
+                });
+            });
+
+            // Mobile menu
+            const hamburger = document.querySelector('.hamburger');
+            const navMenu = document.querySelector('.nav-menu');
+
+            hamburger.addEventListener('click', () => {
+                navMenu.classList.toggle('active');
+                hamburger.classList.toggle('active');
+            });
+
+            // WhatsApp pulse animation
+            const whatsappBtn = document.querySelector('.whatsapp-float');
+            setInterval(() => {
+                whatsappBtn.classList.add('pulse');
+                setTimeout(() => {
+                    whatsappBtn.classList.remove('pulse');
+                }, 1000);
+            }, 5000);
+        });
+    </script>
+</body>
+</html>
